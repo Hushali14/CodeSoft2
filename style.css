@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d9cbcb;
+    font-size:larger;
+}
+
+.container {
+    text-align: center;
+    padding: 40px;
+}
+
+/* LEVEL TEXT */
+.level {
+    font-style: italic;
+    letter-spacing: 3px;
+}
+
+/* TASK BOX */
+.task-box h1 {
+    display: inline-block;
+    background-color: #b3ea5a;
+    color: white;
+    padding: 10px 20px;
+}
+
+.task-box span {
+    background-color: #5a78d1;
+    padding: 5px 10px;
+}
+
+/* HEADING */
+.heading {
+    color: #c12121;
+    text-decoration: underline;
+}
+
+/* DESCRIPTION */
+.description {
+    max-width: 800px;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+
+/* BUTTONS */
+.buttons {
+    margin-top: 20px;
+}
+
+.buttons span {
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+.buttons a {
+    text-decoration: underline;
+    font-weight: bold;
+    color: black;
+}
